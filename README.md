@@ -138,7 +138,7 @@ Pending pilot results are shown as **Pending**, not filled with placeholder numb
 
 ## 8. How to run
 
-1. Open `notebook/churn_retention.ipynb` in Google Colab.
+1. Open `notebook/Customer-Churn-Analysis.ipynb` in Google Colab.
 2. Set `DATA_DIR` to the folder containing `Client.csv` and `Record.csv`.
 3. Choose **Run all**. Output files are saved to the same folder.
 
