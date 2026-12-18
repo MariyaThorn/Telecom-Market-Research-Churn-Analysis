@@ -15,12 +15,10 @@ An end-to-end analysis that validates the data, tests why customers churn, ranks
 
 ## Key results
 
-> Fill these in from your final run.
-
-- **Churn drivers:** [for example, churners have older equipment (X vs Y days) and lower usage, but each effect is small]
-- **Hypotheses:** H1 [verdict], H2 [verdict], H3 [verdict] (see the table in the notebook)
-- **Model:** the top 10% of customers by risk contains churners [X] times as often as a random 10% (lift), with ROC-AUC [X]
-- **Pilot:** top 20% by risk, split 50/50 into offer and control, [X] customers per group needed
+- **Churn drivers:** churners tend to have older equipment, lower usage and fewer care calls, but each effect is small.
+- **Hypotheses:** H1 Supported (+4.1 percentage-point gap), H2 Supported (+9.6 points), and H3 Supported (+5.0 points).
+- **Model:** the top 10% of customers by risk is 79.1% churners, 1.60 times the 49.6% random baseline (lift), with ROC-AUC 0.694.
+- **Pilot:** top 20% by risk, split 50/50 into offer and control, 8,511 customers per group needed.
 
 ## 1. Business problem
 
