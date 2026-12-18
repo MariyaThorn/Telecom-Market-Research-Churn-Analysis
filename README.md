@@ -127,16 +127,9 @@ Pending pilot results are shown as **Pending**, not filled with placeholder numb
 - Remaining demographic proxies (income, neighbourhood segment) need a fairness review.
 - Hypotheses were suggested by exploring this data and need confirming on a new period.
 
-## 7. Next steps
+## 7. How to run
 
-1. Run the pilot and collect `Customer_ID`, `contacted`, `churned` for both groups.
-2. Compare offer and control, and update the three pending KPI rows.
-3. Repeat the analysis on banking data, with true RFM built from transaction dates.
-4. Confirm the hypotheses on a new period.
-
-## 8. How to run
-
-1. Open `notebook/Customer-Churn-Analysis.ipynb` in Google Colab.
+1. Open `notebook/Customer Churn Analysis.ipynb` in Google Colab.
 2. Set `DATA_DIR` to the folder containing `Client.csv` and `Record.csv`.
 3. Choose **Run all**. Output files are saved to the same folder.
 
