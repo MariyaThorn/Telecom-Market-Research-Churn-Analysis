@@ -1,4 +1,5 @@
-Customer Churn and Retention: Project Documentation
+# Customer Churn and Retention: Project Documentation
+
 **1. Objective**
 
 Find out why customers leave, rank customers by churn risk, and design a retention pilot. Telecom data is used as a stand-in to demonstrate a method that applies to digital banking.
