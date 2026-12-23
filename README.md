@@ -2,7 +2,7 @@
 
 **Which customers are likely to leave, why, and what should we do about it?**
 
-An end-to-end analysis that validates the data, tests why customers churn, ranks customers by churn risk, and designs a retention pilot. Telecom data is used as a stand-in to demonstrate a method that applies to digital banking.
+An end-to-end analysis that validates the data, tests why customers churn, ranks customers by churn risk, and designs a retention pilot.
 
 ## At a glance
 
@@ -103,20 +103,8 @@ Checks: duplicate IDs, records lost in the merge, invalid target values, duplica
 
 The 4% and 3.2% churn figures are **assumptions**, to be replaced with real baseline churn.
 
-## 5. Dashboard
 
-Power BI, four pages following the PDCA cycle:
-
-| Page | Shows |
-|---|---|
-| Plan | KPI table with status, hypotheses |
-| Do | Churn by usage and device age, risk score distribution, hypothesis verdicts |
-| Check | Model KPIs: Met, Not met or Pending |
-| Act | Pilot plan and next steps |
-
-Pending pilot results are shown as **Pending**, not filled with placeholder numbers.
-
-## 6. Limitations
+## 5. Limitations
 
 - Telecom data, not banking data.
 - Balanced sample, so churn rates and risk scores are not real-world probabilities.
@@ -127,7 +115,7 @@ Pending pilot results are shown as **Pending**, not filled with placeholder numb
 - Remaining demographic proxies (income, neighbourhood segment) need a fairness review.
 - Hypotheses were suggested by exploring this data and need confirming on a new period.
 
-## 7. How to run
+## 6. How to run
 
 1. Open `notebook/Customer Churn Analysis.ipynb` in Google Colab.
 2. Set `DATA_DIR` to the folder containing `Client.csv` and `Record.csv`.
